@@ -1,0 +1,19 @@
+{
+  "name": "生活手账",
+  "short_name": "生活",
+  "description": "只给自己用的生活手账：饮食、收支、健康分、运动、学习、心愿。数据只存在本机。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3EDE3",
+  "theme_color": "#235C9E",
+  "icons": [
+    { "src": "icons/icon-180-v3.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icons/icon-192-v3.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512-v3.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-1024-v3.png", "sizes": "1024x1024", "type": "image/png" },
+    { "src": "icons/icon-512-maskable-v3.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
